@@ -4,7 +4,7 @@ I'm a Computer Science student and software developer focused on building modern
 
 ## 🧑‍💻 About Me
 
-- 🎓 Computer Science student and hands-on software developer
+- 🎓 Software Engineer and hands-on software developer
 - 💻 Building full-stack web applications and useful developer tools
 - 📱 Exploring mobile development with React Native
 - 🐍 Using Python for automation, backend development, and AI projects
@@ -37,9 +37,9 @@ I'm a Computer Science student and software developer focused on building modern
 | **University Clinic Management System** | A streamlined system for managing clinic workflows and records |
 | **AI Job Search Automation** | Tools to organize job discovery, applications, and follow-up workflows |
 | **Tech Enterprises** | Web and software solutions built around practical business needs |
-| [**RoleWise**](https://github.com/Chidiebubepeter49/RoleWise) | TypeScript project currently under active development |
-| [**Portfolio**](https://github.com/Chidiebubepeter49/portfoilo) | Personal portfolio project |
-| [**api-loc**](https://github.com/Chidiebubepeter49/api-loc) | JavaScript API distributor in development |
+| **RoleWise** | TypeScript project currently under active development |
+| **Portfolio** | Personal portfolio project |
+| **api-loc**| JavaScript API distributor in development |
 
 ## 📊 GitHub Activity
 
@@ -63,6 +63,5 @@ I'm a Computer Science student and software developer focused on building modern
 ## 🤝 Connect
 
 - [LinkedIn](https://www.linkedin.com/in/chidiebube-peter-0a330a3b5/)
-- [GitHub](https://github.com/Chidiebubepeter49)
 
 > Open to collaborating on meaningful software, automation, and AI projects.
